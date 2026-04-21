@@ -1,5 +1,27 @@
-# 💫 About Me:
-## 👋 Hi, I'm Syed Irfan<br><br>🎓 BCS Student | 💻 Software Tester @ Accenture  <br>🚀 Aspiring Full Stack Developer & Data Engineer  <br><br>- 🔭 Currently working on: Web development & AI projects  <br>- 🌱 Learning: Data Structures, System Design & Python  <br>- 💡 Interested in: AI, Web Apps, Automation  <br>- 🎯 Goal: To become a skilled Software Engineer in 2026  <br>- ⚡ Fun fact: I love building creative projects & solving problems  <br><br>📫 Reach me at: sayyedirfaan263@gmail.com  
+# About Me
+
+Hi, I’m Syed Irfan.
+
+I have completed my Bachelor of Computer Science (BCS) and currently work as a Software Tester at Accenture. I am an aspiring Software Engineer with a strong interest in backend and full-stack development.
+
+I have hands-on experience building projects involving REST APIs, databases, and web applications. I am continuously improving my skills in Data Structures, System Design, and Python.
+
+**Current Focus**
+- Web development and backend systems
+- API development and integration
+- Problem solving using data structures
+
+**Interests**
+- Backend development
+- Scalable web applications
+- Automation and practical software solutions
+
+**Goal**
+To become a skilled Software Engineer and contribute to real-world, impactful projects.
+
+**Contact**
+Email: sayyedirfaan263@gmail.com  
+LinkedIn: https://linkedin.com/in/ifxu  
 
 
 ## 🌐 Socials:
